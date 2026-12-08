@@ -41,6 +41,9 @@ npm install
 ## 2. Telefonda çalıştırma (Expo Go)
 
 1. Telefona **Expo Go** uygulamasını kurun (Google Play / App Store).
+
+> **iPhone için giriş şart:** Bilgisayarda `npx expo login` ile, telefonda Expo Go içinde **aynı Expo hesabıyla** giriş yapın. Hesaplar farklıysa veya biri eksikse proje açılmaz ([ayrıntı](https://docs.expo.dev/troubleshooting/expo-go-sign-in-required)).
+
 2. Bilgisayarda `mobile` klasöründe:
 
 ```powershell
@@ -81,7 +84,9 @@ npx expo start --lan --clear
 
 ## 4. Expo Go ile yayınlama (kalıcı bağlantı)
 
-`npx expo start` ile açılan QR kod, yalnızca bilgisayarınız açıkken çalışır. Bilgisayar kapalıyken de açılabilen kalıcı bir sürüm için **EAS Update** kullanılır:
+`npx expo start` ile açılan QR kod, yalnızca bilgisayarınız açıkken çalışır. Bilgisayar kapalıyken de açılabilen kalıcı bir sürüm için **EAS Update** kullanılır.
+
+> **Dikkat:** Expo Go, EAS Update ile yayınlanan projeyi yalnızca **proje sahibine veya ekip üyelerine** açar ([duyuru](https://expo.dev/changelog/expo-go-loading-changes-may-2026)). Hocanız gibi başka bir kişi bu QR kodla açamaz. Bunun yerine projeyi kendi bilgisayarında çalıştırabilir (Bölüm 2) veya Android için [APK paylaşabilirsiniz](https://docs.expo.dev/build/internal-distribution/).
 
 1. https://expo.dev adresinde ücretsiz bir **Expo hesabı** oluşturun.
 2. `mobile` klasöründe sırasıyla:
@@ -98,7 +103,7 @@ npx eas-cli@latest update:configure
 npx eas-cli@latest update --branch production --message "VetCare ilk sürüm"
 ```
 
-3. Komut bittiğinde terminalde bir **expo.dev bağlantısı** çıkar. Bu sayfada (proje → Updates) güncellemenin **Expo Go ile açma QR kodu** bulunur. Bu bağlantıyı veya QR kodu hocanızla paylaşabilirsiniz.
+3. Komut bittiğinde terminalde bir **expo.dev bağlantısı** çıkar. Bu sayfada (proje → Updates) güncellemenin **Expo Go ile açma QR kodu** bulunur.
 
 ## 5. Proje yapısı
 
