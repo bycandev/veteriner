@@ -1,0 +1,19 @@
+# Paketler (npm install ile yeniden kurulur)
+node_modules/
+
+# Derleme çıktıları
+frontend/dist/
+
+# Veritabanı ve JWT gizli anahtarı (her bilgisayarda otomatik oluşur)
+backend/data/
+
+# Gizli ayarlar / kişisel dosyalar
+.env
+.env.*
+.claude/settings.local.json
+**/.claude/settings.local.json
+
+# Loglar ve sistem dosyaları
+*.log
+.DS_Store
+Thumbs.db
