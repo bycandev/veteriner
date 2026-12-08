@@ -107,3 +107,5 @@ Sağlam bulunan kısımlar: veritabanı tabloları ve ilişkileri (FOREIGN KEY),
 **Doğrulama:** API testi 34/34, `expo-doctor` 20/20, Android paketleme başarılı, web arayüzünün sayfaları hatasız açıldı. Gemini zaman aşımı sahte `fetch` ile denendi (gerçek API anahtarı kullanılmadı).
 
 **Kalan:** Uygulamayı telefonda Expo Go ile açmak (Bölüm 1.3).
+
+**Bağlantı ek testi:** SDK 58'de `npx expo start --tunnel` Expo hesabı istiyor. `npx expo start --tunnel ngrok` ile paketin tamamı tunnel üzerinden iki kez indirildi (yaklaşık 55 sn). `mobile/README.md` güncellendi.

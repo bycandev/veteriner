@@ -50,11 +50,13 @@ npx expo start
 3. Terminalde çıkan **QR kodu** okutun:
    - **Android:** Expo Go uygulamasının içindeki "Scan QR code" ile.
    - **iPhone:** Kamera uygulamasıyla.
-4. Telefon ile bilgisayar **aynı Wi-Fi ağında** olmalıdır. Farklı ağdaysanız veya bağlanamıyorsanız:
+4. Telefon ile bilgisayar **aynı Wi-Fi ağında** olmalıdır. Farklı ağdaysanız, yurt/okul gibi ortak bir ağdaysanız (cihazların birbirine erişmesi engellenebilir) veya bağlanamıyorsanız:
 
 ```powershell
-npx expo start --tunnel
+npx expo start --tunnel ngrok
 ```
+
+İlk seferde `@expo/ngrok` paketini kurmayı sorarsa onaylayın. (`ngrok` yazmadan sadece `--tunnel` kullanmak Expo hesabıyla giriş ister.) Tunnel yavaş olabilir; ilk açılış bir dakikayı bulabilir.
 
 ### Telefon bağlanamıyorsa ("Could not connect to development server")
 
