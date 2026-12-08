@@ -56,6 +56,19 @@ npx expo start
 npx expo start --tunnel
 ```
 
+### Telefon bağlanamıyorsa ("Could not connect to development server")
+
+1. **iPhone:** Ayarlar → Expo Go → **Yerel Ağ** iznini açın.
+2. **Windows Güvenlik Duvarı:** Node.js'e **Özel ağ** izni verin.
+3. **Kişisel erişim noktası:** Bilgisayar telefonun erişim noktasına bağlıysa, Expo Go o telefonda veya aynı erişim noktasındaki başka bir telefonda çalışmalıdır. Bağlantı koparsa yeniden bağlanıp sunucuyu yeniden başlatın.
+4. Önbelleği temizleyerek yerel ağ modunda deneyin:
+
+```powershell
+npx expo start --lan --clear
+```
+
+*"Project is incompatible with this version of Expo Go"* mesajı çıkarsa telefondaki Expo Go'yu mağazadan güncelleyin.
+
 ## 3. Gemini API anahtarı (yapay zekâ için)
 
 1. https://aistudio.google.com/apikey adresinde Google hesabınızla **API anahtarı oluşturun** (ücretsiz kullanım kotası vardır).
